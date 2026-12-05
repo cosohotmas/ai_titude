@@ -194,13 +194,6 @@ export default function App() {
               </span>
               <div className="flex items-center gap-3">
                 <span>프롬프트 원칙 완료 {completedPromptSteps.length} / 7</span>
-                <button
-                  type="button"
-                  onClick={() => goToStep(0)}
-                  className="text-blue-700 hover:underline font-medium cursor-pointer whitespace-nowrap"
-                >
-                  가이드 영상 보기
-                </button>
               </div>
             </div>
 

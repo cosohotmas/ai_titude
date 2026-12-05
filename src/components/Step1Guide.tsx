@@ -1,10 +1,8 @@
-import React, { useState } from 'react';
+import React from 'react';
 import { COMPLAINT_CASES, CaseId } from '../data/workshopData';
 import {
   ArrowRight,
   Check,
-  ChevronDown,
-  ChevronUp,
   FileText,
   Layers,
   ShieldCheck,
@@ -22,9 +20,6 @@ export const Step1Guide: React.FC<Step1GuideProps> = ({
   onSelectCase,
   onStartStep2,
 }) => {
-  const [showNoticeImage, setShowNoticeImage] = useState(false);
-  const [imageError, setImageError] = useState(false);
-
   const selectedCase = COMPLAINT_CASES[selectedCaseId];
 
   const roadmapPhases = [
@@ -87,19 +82,6 @@ export const Step1Guide: React.FC<Step1GuideProps> = ({
                 <span>2단계 프롬프트 퀴즈 시작하기</span>
                 <ArrowRight className="w-4 h-4" />
               </button>
-
-              <button
-                type="button"
-                onClick={() => setShowNoticeImage((prev) => !prev)}
-                className="inline-flex items-center justify-center gap-1.5 px-4 py-3 rounded-lg border border-slate-300 bg-white hover:bg-slate-50 text-slate-700 text-sm font-medium transition-colors cursor-pointer"
-              >
-                <span>실습 과제 원문 안내 보기</span>
-                {showNoticeImage ? (
-                  <ChevronUp className="w-4 h-4 text-slate-500" />
-                ) : (
-                  <ChevronDown className="w-4 h-4 text-slate-500" />
-                )}
-              </button>
             </div>
           </div>
 
@@ -132,47 +114,6 @@ export const Step1Guide: React.FC<Step1GuideProps> = ({
             </dl>
           </div>
         </div>
-
-        {/* Collapsible Official Assignment Notice */}
-        {showNoticeImage && (
-          <div className="mt-6 pt-6 border-t border-slate-200">
-            <div className="flex flex-col md:flex-row gap-6 items-start">
-              <div className="w-full md:w-1/2 bg-slate-50 border border-slate-200 rounded-lg overflow-hidden">
-                {!imageError ? (
-                  <img
-                    src="/assets/aistudio/image_befdc900.png"
-                    alt="AI와 함께하는 슬기로운 직무 생활 실습 과제 안내 원문"
-                    referrerPolicy="no-referrer"
-                    onError={() => setImageError(true)}
-                    className="w-full h-auto object-contain block"
-                  />
-                ) : (
-                  <div className="p-6 text-sm text-slate-600 space-y-2">
-                    <p className="font-semibold text-slate-900">과제 안내 원문 요약</p>
-                    <p>
-                      과제 1. AI를 활용한 민원 답변 작성: 공공기관에서 근무한다고 가정하고,
-                      생성형 AI를 활용하여 민원에 대한 답변을 작성해 보세요. 민원 내용과 AI를
-                      활용하여 작성한 답변을 제출해 주세요.
-                    </p>
-                  </div>
-                )}
-              </div>
-              <div className="w-full md:w-1/2 space-y-3 text-sm text-slate-600 leading-relaxed">
-                <h3 className="text-base font-bold text-slate-900">
-                  과제 안내 핵심 포인트
-                </h3>
-                <p>
-                  본 실습 웹앱은 위 안내문 중 <strong className="text-slate-900">과제 1(AI를 활용한 민원 답변 작성)</strong>을
-                  가장 실무적이고 정확하게 수행할 수 있도록 10단계 워크숍 형태로 구성되어 있습니다.
-                </p>
-                <p>
-                  단순히 AI에게 한 줄 질문을 던지는 수준을 넘어, 실제 공공기관 현업에서 요구되는
-                  개인정보 비식별화, 거절·안내의 균형, 환각(거짓 법령 생성) 방지까지 체계적으로 익힐 수 있습니다.
-                </p>
-              </div>
-            </div>
-          </div>
-        )}
       </section>
 
       {/* 10-Step Roadmap Grid */}

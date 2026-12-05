@@ -53,7 +53,7 @@ export const IntroPage: React.FC<IntroPageProps> = ({
 
         <p className="text-sm sm:text-base text-slate-600 leading-relaxed max-w-2xl">
           공공기관 민원 답변 작성 과제를 처음 접해도 걱정하지 마세요. 신입 주무관
-          가이드 영상으로 1단계부터 10단계까지 먼저 살펴보고, 원할 때 바로 실습을
+          가이드로 1단계부터 10단계까지 먼저 살펴보고, 원할 때 바로 실습을
           시작할 수 있습니다.
         </p>
       </section>
