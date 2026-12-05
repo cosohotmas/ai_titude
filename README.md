@@ -1,89 +1,73 @@
-# 🤖 AI-titude (AI 활용 레벨 테스트)
+# 🏛️ AI 민원 실무 워크숍 (`AI-titude`)
 
-> **"내 AI 활용법은 '능숙한 비서 부리기'일까, 아니면 그냥 '고급 검색창' 수준일까?"**  
-> 대학생과 직장인을 위한 실전 공감 100% 인터랙티브 AI 활용 유형 테스트 웹앱입니다.
+> **"딱딱한 민원 과제, 신입 주무관과 10단계로 쉽게 끝내요!"**  
+> **「AI와 함께하는 슬기로운 직무 생활」 — 과제 1. AI를 활용한 공공기관 민원 답변 작성**을 목표로 구성된 10단계 인터랙티브 현업 실습 웹앱입니다.
 
 ### 🌐 [👉 배포 사이트 바로가기 (Live Demo): https://aititude.vercel.app/](https://aititude.vercel.app/)
 
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-aititude.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://aititude.vercel.app/)
 [![GitHub](https://img.shields.io/badge/GitHub-cosohotmas%2Fai__titude-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/cosohotmas/ai_titude.git)
 [![React](https://img.shields.io/badge/React-19.0-61DAFB?logo=react&logoColor=black)](https://react.dev/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5.0+-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-[![Vite](https://img.shields.io/badge/Vite-8.0+-646CFF?logo=vite&logoColor=white)](https://vitejs.dev/)
-[![TailwindCSS](https://img.shields.io/badge/TailwindCSS-v4.0-06B6D4?logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
-[![Motion](https://img.shields.io/badge/Motion-12.0+-FF0055?logo=framer&logoColor=white)](https://motion.dev/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![TypeScript](https://img.shields.io/badge/TypeScript-7.0-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![Vite](https://img.shields.io/badge/Vite-8.3-646CFF?logo=vite&logoColor=white)](https://vitejs.dev/)
+[![TailwindCSS](https://img.shields.io/badge/TailwindCSS-v4.3-06B6D4?logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
+[![Motion](https://img.shields.io/badge/Motion-12.23-FF0055?logo=framer&logoColor=white)](https://motion.dev/)
 
 ---
 
 ## 🖥️ 서비스 미리보기 (Preview)
 
-[![AI-titude Live Preview](./preview.jpg)](https://aititude.vercel.app/)  
+[![AI 민원 실무 워크숍 Live Preview](./preview.jpg)](https://aititude.vercel.app/)  
 > 🔗 **[https://aititude.vercel.app/](https://aititude.vercel.app/)**  
-> *(위 이미지를 클릭하면 실제 배포된 테스트 페이지로 바로 연결됩니다.)*
+> *(위 이미지를 클릭하면 실제 배포된 실습 워크숍 페이지로 바로 이동합니다.)*
 
 ---
 
 ## 📌 프로젝트 소개 (About Project)
 
-생성형 AI(ChatGPT, Claude, Gemini, Midjourney 등)가 일상과 업무의 기본 도구가 된 시대,  
-사람들은 자신이 **"AI를 얼마나 제대로, 효율적으로 활용하고 있는지"** 끊임없이 궁금해합니다.
+공공기관 실무자 및 직무 교육 수강생이 생성형 AI(ChatGPT, Claude, Gemini 등)를 활용해 **실제 민원 답변을 안전하고 설득력 있게 작성**할 수 있도록 설계된 단계별 실습형 웹 애플리케이션입니다.
 
-**AI-titude**는 기획서 작성, 거래처 이메일, 팩트체크, 최신 툴 탐색 등 직장인과 대학생이 자주 겪는 현실적인 8가지 시나리오를 바탕으로 개인의 AI 활용 태도와 역량을 입체적으로 분석하고, 개성 넘치는 페르소나로 진단해주는 반응형 웹 애플리케이션입니다.
+단순히 이론을 읽거나 단발성 질문을 던지는 데 그치지 않고, **인트로 가이드 → 1단계 과제 안내 및 사례 선택 → 2~8단계 프롬프트 작성법 7원칙 퀴즈 및 실시간 프롬프트 조립 → 9단계 종합 실전 평가 → 10단계 전체 요약·완성 예제·맞춤 생성기**로 이어지는 10단계 커리큘럼을 제공합니다.
 
 - **배포 URL:** [https://aititude.vercel.app/](https://aititude.vercel.app/)
 - **GitHub 저장소:** [https://github.com/cosohotmas/ai_titude.git](https://github.com/cosohotmas/ai_titude.git)
 
 ---
 
+## 🧭 10단계 워크숍 흐름 (Workshop Flow)
+
+| 단계 | 구성 | 주요 학습 및 실습 내용 |
+|---|---|---|
+| **인트로** | 신입 주무관 챗봇 가이드 | 사원증을 멘 신입 주무관(`김주무관`) 캐릭터가 1~10단계 전체 진행 방식을 수동 넘김(`이전 단계` / `다음 단계 보기`) 씬으로 안내 |
+| **1단계** | 과제 안내 및 민원 선택 | 과제 1 목표 및 원문 안내문 확인, 3종 공공기관 민원 시나리오(불법 주정차·청년 월세·공원 시설 보수) 중 실습 대상 선택 |
+| **2단계** | 프롬프트 원칙 1 · 역할 부여 | 공공기관 표준 공문서 어조를 이끌어내는 페르소나(`Role`) 지정 퀴즈 및 블록 조립 |
+| **3단계** | 프롬프트 원칙 2 · 맥락 분리 | 감정적 민원 원문에서 핵심 쟁점과 행정 근거를 구분해 입력하는 전략 학습 |
+| **4단계** | 프롬프트 원칙 3 · 보안·비식별화 | 민원인 성명, 연락처, 상세주소 마스킹(`[민원인 A]`) 보안 수칙 점검 |
+| **5단계** | 프롬프트 원칙 4 · 4단 답변 구조 | `공감·사과 → 근거 설명 → 대안·일정 제시 → 정중한 마무리` 응대 구조 설계 |
+| **6단계** | 프롬프트 원칙 5 · 형식·분량 제어 | 국민신문고·공식 답변란에 바로 적용 가능한 550~700자 분량 및 포맷 제약 설정 |
+| **7단계** | 프롬프트 원칙 6 · 환각 통제 | 가짜 조례 번호·허위 연락처 생성을 막는 `[담당자 연락처 기재]` 빈칸 표기 지침 |
+| **8단계** | 프롬프트 원칙 7 · 반복 개선 | 1차 초안 검토 후 어조·어휘 난이도를 교정하는 후속 프롬프트 전략 학습 |
+| **9단계** | 전체 종합 퀴즈 | 결함 프롬프트 진단, 거절 민원 응대, 최종 검수, 후속 수정 등 종합 4문항 평가 |
+| **10단계** | 전체 요약 & 실전 예제 | 7원칙 요약표, 3대 사례 완성 프롬프트·답변 원클릭 복사, 맞춤형 프롬프트 생성기, 제출 전 체크리스트 |
+
+---
+
 ## ✨ 핵심 기능 (Key Features)
 
-### 1. 🤖 감정 반응형 애니메이션 아바타 ('아이봇')
-- 질문마다 생각하고, 놀라고, 호기심을 갖고, 데이터를 스캔하는 벡터 애니메이션 캐릭터가 친근하게 말풍선으로 테스트를 안내합니다.
-- 결과 화면에서는 진단된 유형에 맞는 고유 코스튬(디렉터 안경, 닌자 고글, 탐정 돋보기 등)으로 변신합니다.
+### 1. 🧑‍💼 사원증 멘 신입 주무관 캐릭터 가이드 (IntroPage)
+- 인트로 최상단 소개글 아래 배치된 인터랙티브 가이드 스테이지에서 `김주무관` 캐릭터가 단계별 표정 변화(인사, 집중, 보안 방패, 공감 하트, 돋보기, 축하 등)와 대사로 1~10단계를 친근하게 설명합니다.
+- 자동 재생 없이 사용자가 직접 **이전 단계 / 다음 단계 보기 / 1~10단계 버튼**을 눌러 원하는 속도로 살펴보고, 언제든 **1단계 실습 시작하기**로 바로 이동할 수 있습니다.
 
-### 2. 🎯 현실 공감 100% 8대 시나리오 질문
-- **기획 & 초안 작성:** 내일 아침까지 시장 조사 보고서를 내야 할 때
-- **프롬프트 교정:** AI가 말귀를 못 알아들었을 때의 대처법
-- **팩트체크 & 할루시네이션:** 그럴싸한 거짓 통계를 발견했을 때
-- **비즈니스 이메일:** 까다로운 거래처에 정중하지만 단호한 거절 답장을 쓸 때
-- **신규 툴 적응:** SNS에서 화제가 된 최신 AI 툴을 접했을 때
-- **데이터 분석:** 100페이지 방대한 자료와 엑셀을 마주했을 때
-- **아이디어 발산:** 오후 3시, 기획 아이디어가 막혔을 때
-- **미래 경쟁력:** 전사 AI 의무화 시대 나의 생존 포지션
+### 2. 🧩 실시간 민원 프롬프트 조립 보드 (Steps 2~8)
+- 좌측에서 4지선다 퀴즈를 풀면 즉시 정답/오답 실무 해설이 표시되며, 우측 **실시간 민원 프롬프트 조립 보드**에 1단계에서 선택한 민원 사례 맞춤형 프롬프트 블록이 순서대로 채워집니다.
 
-### 3. 📊 4대 역량 다각도 시각화 (0~100점)
-사용자의 답변 패턴을 바탕으로 4개 핵심 영역을 정밀하게 점수화합니다:
-- **🎯 프롬프트 디렉팅력:** 역할(Role), 제약, 형식을 정교하게 설계하는 지시력
-- **⚡ 워크플로우 생산성:** 불필요한 반복 노동을 줄이고 칼퇴를 이끄는 시간 단축력
-- **🛡️ 비판적 검증력:** 거짓 정보(할루시네이션)를 꿰뚫어 보는 팩트체크력
-- **🚀 툴 스택 확장성:** 텍스트를 넘어 멀티모달과 최신 도구를 엮어 쓰는 확장력
-- **SVG 기반 반응형 레이더 차트**와 **컬러풀한 진행 바(Progress Bar)**로 한눈에 역량 밸런스를 확인합니다.
+### 3. 📝 종합 실전 평가 및 즉시 해설 (Step 9)
+- 잘못 작성된 프롬프트에서 개인정보 유출·환각 유도 등 결함을 진단하는 4개 종합 문항을 통해 실무 적용 준비도를 점검합니다.
 
-### 4. 🎭 6대 AI 페르소나 매칭
-좋고 나쁨이 아닌, 각자의 업무 스타일과 매력이 담긴 6가지 캐릭터를 도출합니다:
-1. **AI 부사수 쥐잡듯이 잡는 ‘깐깐한 총괄 디렉터’ 🎩**  
-   *“모호한 지시는 모호한 재앙을 낳을 뿐! 배경 설명부터 말투까지 칼같이 정해주는 프로 지시러”*
-2. **3초 만에 복붙하고 사라지는 ‘칼퇴의 지배자’ ⚡**  
-   *“인간의 노동은 최소화하고 퇴근 시간은 최대화하는 실속형 스피드 레이서”*
-3. **AI 말은 콩으로 메주를 쑨대도 안 믿는 ‘의심암귀 감찰관’ 🔍**  
-   *“AI의 거짓말(할루시네이션)을 귀신같이 잡아내는 인간 필터링 머신”*
-4. **신상 툴만 보면 일단 가입부터 하는 ‘장비빨 툴 유목민’ 🚀**  
-   *“PPT, 코딩, 이미지까지 계정만 10개 넘는 최신 트렌드 안테나”*
-5. **AI에게도 깍듯하게 인사하는 ‘과몰입 소통러’ ☕**  
-   *“소회의실에서 AI와 1:1 티타임 가지며 아이디어를 꽃피우는 브레인스토머”*
-6. **자판기처럼 딱 필요한 것만 뽑아먹는 ‘미니멀리스트 실속파’ 🎯**  
-   *“기교 없이 본론만 던져 80%의 효율을 챙기는 쿨한 가성비 장인”*
-
-### 5. 🤝 동료 유형 궁합 & 액션 플랜
-- **환상의 듀오**와 **환장의 콤비** 매칭으로 동료들과 결과를 공유하고 대화할 재미 제공
-- 각 유형별 맞춤형 **핵심 강점**, **주의할 점**, **레벨업을 위한 추천 행동 3개** 수록
-
-### 6. 📱 모바일 & PC 완벽 반응형 + 소셜 바이럴 기능
-- 모바일 한 손 터치에 최적화된 큼직한 선택 카드 & PC 키보드 1~4 단축키 지원
-- **친구에게 공유하기 (Web Share API 연동)**
-- **링크 복사하기 (클립보드 자동 복사 + 토스트 알림)**
-- **결과 축하 컨페티(폭죽) 파티클 연출**
+### 4. 🛠️ 과제 1 완성 키트 & 맞춤 프롬프트 생성기 (Step 10)
+- **3종 민원 사례별 완성 프롬프트 + AI 생성 답변 예시** 및 **과제 1 제출 양식 통째로 복사** 기능 제공
+- 기관명, 담당 부서명, 민원 요지, 행정 근거, 어조(공감·위로형 / 원칙·정중형 / 절차·안내형)를 직접 입력해 즉시 복사 가능한 **맞춤형 프롬프트 생성기** 탑재
+- 개인정보 마스킹·사실관계 검수 여부를 점검하는 **최종 셀프 점검표** 제공
 
 ---
 
@@ -91,13 +75,12 @@
 
 | 구분 | 기술 / 라이브러리 |
 |---|---|
-| **배포 환경 (Hosting)** | [Vercel](https://vercel.com/) ([https://aititude.vercel.app/](https://aititude.vercel.app/)) |
+| **배포 환경** | [Vercel](https://vercel.com/) ([https://aititude.vercel.app/](https://aititude.vercel.app/)) |
 | **Framework** | [React 19](https://react.dev/) + [Vite 8](https://vitejs.dev/) |
-| **Language** | [TypeScript](https://www.typescriptlang.org/) |
+| **Language** | [TypeScript 7](https://www.typescriptlang.org/) |
 | **Styling** | [Tailwind CSS v4](https://tailwindcss.com/) |
-| **Animation** | [Motion (Framer Motion v12)](https://motion.dev/) |
+| **Animation** | [Motion (v12)](https://motion.dev/) |
 | **Icons** | [Lucide React](https://lucide.dev/) |
-| **Effects** | [Canvas Confetti](https://www.npmjs.com/package/canvas-confetti) |
 
 ---
 
@@ -105,67 +88,58 @@
 
 ```bash
 ai_titude/
-├── preview.jpg                 # README 및 배포 프리뷰 이미지
-├── index.html                  # HTML 엔트리 포인트 (SEO 메타태그 설정)
-├── metadata.json               # 앱 메타데이터
-├── package.json                # 프로젝트 의존성 및 스크립트
-├── tsconfig.json               # 타입스크립트 환경설정
-├── vite.config.ts              # Vite 빌드 설정
+├── docs/                           # 기획서, PRD, 상세 스펙 문서
+│   ├── spec/
+│   │   └── workshop-spec.md        # 컴포넌트·상태·데이터 상세 기술 명세
+│   ├── 기획서.md                    # 프로젝트 기획 배경, 목표, 10단계 구성안
+│   └── prd.md                      # 제품 요구사항 정의서 (PRD)
+├── public/
+│   ├── assets/aistudio/            # 과제 안내 참고 이미지 에셋
+│   └── preview.jpg                 # 배포 프리뷰 이미지
+├── index.html                      # HTML 엔트리 포인트 & Google Fonts/메타태그
+├── metadata.json                   # 앱 메타데이터
+├── package.json                    # 의존성 및 스크립트
+├── tsconfig.json                   # TypeScript 설정
+├── vite.config.ts                  # Vite 설정
 └── src/
-    ├── App.tsx                 # 메인 화면 전환 상태 머신 (Start/Quiz/Analyzing/Result)
-    ├── main.tsx                # React Root 마운트
-    ├── index.css               # Tailwind CSS v4 스타일링
-    ├── components/
-    │   ├── CharacterAvatar.tsx # 표정 및 기분 상태별 SVG 벡터 애니메이션 아바타
-    │   ├── QuestionCard.tsx    # 1문항 카드, 진행률 바, 시나리오 선택지 컴포넌트
-    │   ├── RadarChart.tsx      # 4축 SVG 레이더 다각형 차트 & 역량 점수 바
-    │   └── ResultView.tsx      # 결과 리포트, 궁합, 추천 행동, 공유/복사 컴포넌트
-    └── data/
-        └── testData.ts         # 8개 문항, 4대 측정 영역, 6대 결과 유형 마스터 데이터
+    ├── App.tsx                     # 상단 3존 네비게이션 & 0~10단계 상태 라우팅
+    ├── main.tsx                    # React Root 마운트
+    ├── index.css                   # Tailwind CSS v4 및 폰트 토큰
+    ├── data/
+    │   └── workshopData.ts         # 인트로 10씬, 3대 민원 사례, 2~8단계·9단계 퀴즈, 요약 데이터
+    └── components/
+        ├── CivilServantAvatar.tsx  # 사원증 멘 신입 주무관 SVG 감정 애니메이션 캐릭터
+        ├── IntroPage.tsx           # 인트로 10단계 수동 가이드 & 워크숍 요약 랜딩
+        ├── Step1Guide.tsx          # 1단계: 과제 안내 및 3종 민원 사례 선택
+        ├── StepPromptQuiz.tsx      # 2~8단계: 7원칙 퀴즈 & 실시간 프롬프트 조립 보드
+        ├── Step9FinalQuiz.tsx      # 9단계: 전체 종합 4문항 실전 평가
+        └── Step10Summary.tsx       # 10단계: 7원칙 요약표, 예제 복사, 맞춤 프롬프트 생성기
 ```
 
 ---
 
-## 🚀 빠른 시작 (Getting Started)
+## 📚 기획 및 기술 문서 (Documentation)
 
-### 1. 레포지토리 클론 (Clone)
+- [📄 서비스 기획서 (`docs/기획서.md`)](./docs/기획서.md)
+- [📋 제품 요구사항 정의서 (`docs/prd.md`)](./docs/prd.md)
+- [⚙️ 상세 기술 스펙 (`docs/spec/workshop-spec.md`)](./docs/spec/workshop-spec.md)
+
+---
+
+## 🚀 로컬 실행 방법 (Getting Started)
 
 ```bash
+# 1. 저장소 클론
 git clone https://github.com/cosohotmas/ai_titude.git
 cd ai_titude
-```
 
-### 2. 패키지 설치 (Install Dependencies)
-
-```bash
+# 2. 의존성 설치
 npm install
-```
 
-### 3. 로컬 개발 서버 실행 (Run Dev Server)
-
-```bash
+# 3. 개발 서버 실행 (Port 3000)
 npm run dev
-```
 
-브라우저에서 `http://localhost:3000` (또는 콘솔에 표시된 로컬 포트)으로 접속합니다.
-
-### 4. 프로덕션 빌드 (Build for Production)
-
-```bash
+# 4. 타입 검사 및 프로덕션 빌드
+npm run lint
 npm run build
 ```
-
----
-
-## 💡 점수 계산 알고리즘 (Scoring Algorithm)
-
-- 8개 문항의 각 선택지는 4개 축(`prompting`, `productivity`, `critical`, `toolStack`)에 가중치를 부여합니다.
-- 총점을 기반으로 0~100점 척도로 정규화합니다.
-- 계산된 사용자의 4차원 좌표와 6대 페르소나의 이상적 역량 벡터 간의 **유클리드 거리(Euclidean Distance)**를 측정하여 가장 근접한 최적의 페르소나를 매칭합니다.
-
----
-
-## 📄 라이선스 (License)
-
-This project is licensed under the **MIT License**.  
-자유롭게 포크하여 자신만의 유형 테스트나 사내 교육용 도구로 커스텀하실 수 있습니다.

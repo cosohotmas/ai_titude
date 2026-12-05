@@ -736,3 +736,140 @@ export const SUMMARY_PRINCIPLES: SummaryPrinciple[] = [
     templateSnippet: '"사실은 유지하고 2문단을 쉬운 말로 다듬어줘" 후 담당자 최종 확인',
   },
 ];
+
+export type IntroMood =
+  | 'wave'
+  | 'explain'
+  | 'focus'
+  | 'shield'
+  | 'heart'
+  | 'format'
+  | 'search'
+  | 'polish'
+  | 'quiz'
+  | 'celebrate';
+
+export interface IntroGuideScene {
+  step: number;
+  phase: string;
+  title: string;
+  mood: IntroMood;
+  dialogue: string;
+  highlightText: string;
+  miniPreviewLabel: string;
+  miniPreviewLines: string[];
+}
+
+export const INTRO_GUIDE_SCENES: IntroGuideScene[] = [
+  {
+    step: 1,
+    phase: '과제 안내',
+    title: '1단계 · 과제 목표 확인 & 민원 고르기',
+    mood: 'wave',
+    dialogue:
+      '안녕하세요! 신입 주무관 AI 가이드예요. 먼저 오늘 해볼 민원 사례 3가지 중 하나를 고르며 가볍게 시작해요!',
+    highlightText: '불법 주정차·청년 월세·공원 보수 중 원하는 현장 사례를 선택합니다.',
+    miniPreviewLabel: '실습 사례 선택',
+    miniPreviewLines: ['교통·생활불편 민원', '복지·지원사업 이의제기', '시설·안전 보수 요청'],
+  },
+  {
+    step: 2,
+    phase: '프롬프트 원칙 1',
+    title: '2단계 · AI에게 담당 주무관 역할 주기',
+    mood: 'explain',
+    dialogue:
+      '막연히 답장 써달라고 하면 블로그 말투가 나와요! 10년 차 주무관 역할을 부여해 공문서 톤을 잡는 법을 퀴즈로 배워요.',
+    highlightText: '퀴즈를 맞히면 오른쪽 프롬프트 조립 보드에 [역할] 블록이 채워집니다.',
+    miniPreviewLabel: '조립 블록 01 · Role',
+    miniPreviewLines: ['당신은 10년 경력의', '공공기관 민원 담당 주무관입니다.'],
+  },
+  {
+    step: 3,
+    phase: '프롬프트 원칙 2',
+    title: '3단계 · 민원 요지와 행정 근거 나누기',
+    mood: 'focus',
+    dialogue:
+      '화난 민원 글에는 감정과 요구가 뒤섞여 있죠. 민원 요지와 우리 기관의 행정 근거를 깔끔하게 분리해 넣는 요령을 익혀요!',
+    highlightText: '감정적 표현에 휘둘리지 않고 핵심 쟁점만 정확히 전달하는 법을 연습합니다.',
+    miniPreviewLabel: '조립 블록 02 · Context',
+    miniPreviewLines: ['[민원 요지] 핵심 요구사항 분리', '[행정 근거] 관련 법령·처리 계획 제시'],
+  },
+  {
+    step: 4,
+    phase: '프롬프트 원칙 3',
+    title: '4단계 · 민원인 개인정보 꼼꼼히 가리기',
+    mood: 'shield',
+    dialogue:
+      '잠깐! 이름, 전화번호, 차량번호를 그대로 AI에 넣으면 큰일 나요! 실무에서 꼭 지켜야 할 비식별화 보안 수칙을 짚어드려요.',
+    highlightText: '실명·연락처를 [민원인 A]로 마스킹하는 현업 보안 기준을 점검합니다.',
+    miniPreviewLabel: '조립 블록 03 · Privacy',
+    miniPreviewLines: ['홍길동 (010-1234-5678) →', '[민원인 A], [연락처 비식별] 처리'],
+  },
+  {
+    step: 5,
+    phase: '프롬프트 원칙 4',
+    title: '5단계 · 공감과 원칙의 4단 답변 구조',
+    mood: 'heart',
+    dialogue:
+      '안 되는 요구를 거절할 때가 제일 어렵죠? 공감 → 기준 설명 → 대안 제시 → 마무리 4단 공식으로 민원인의 마음을 여는 법을 배워요.',
+    highlightText: '단호하지만 따뜻한 공공기관 특유의 4단계 응대 흐름을 조립합니다.',
+    miniPreviewLabel: '조립 블록 04 · 4단 구조',
+    miniPreviewLines: ['1. 불편 공감  2. 불가 사유 설명', '3. 실행 대안  4. 정중한 마무리'],
+  },
+  {
+    step: 6,
+    phase: '프롬프트 원칙 5',
+    title: '6단계 · 바로 복붙하는 분량·형식 정하기',
+    mood: 'format',
+    dialogue:
+      'AI가 너무 길게 쓰거나 이모지를 붙이면 수정하기 번거롭죠. 600자 내외, 3~4단락으로 깔끔하게 뽑아내는 제약을 걸어봅니다.',
+    highlightText: '국민신문고·홈페이지에 바로 붙여넣을 수 있는 분량과 형식을 제어합니다.',
+    miniPreviewLabel: '조립 블록 05 · Format',
+    miniPreviewLines: ['공백 포함 550~700자 내외', '3~4단락 구성 · 이모지 금지'],
+  },
+  {
+    step: 7,
+    phase: '프롬프트 원칙 6',
+    title: '7단계 · 가짜 조례·거짓 번호 막기',
+    mood: 'search',
+    dialogue:
+      'AI가 없는 조례 번호나 가짜 전화번호를 그럴싸하게 지어낼 때가 있어요! 모르는 정보는 빈칸으로 두게 막는 비법을 알려드릴게요.',
+    highlightText: '확인되지 않은 정보는 [담당자 확인 필요]로 비우도록 환각 통제 지침을 넣습니다.',
+    miniPreviewLabel: '조립 블록 06 · Fact-Check',
+    miniPreviewLines: ['미확인 법령·연락처 창작 금지', '[담당자 연락처 기재] 빈칸 처리'],
+  },
+  {
+    step: 8,
+    phase: '프롬프트 원칙 7',
+    title: '8단계 · 한 번 더 다듬어 100점 만들기',
+    mood: 'polish',
+    dialogue:
+      '초안이 조금 딱딱하게 나왔나요? 대화창을 새로 열지 않고 딱 원하는 문단만 쉬운 말로 고쳐달라고 후속 지시하는 팁을 익혀요!',
+    highlightText: '7가지 원칙이 모두 모이면 나만의 민원 프롬프트가 완성됩니다.',
+    miniPreviewLabel: '조립 블록 07 · Refinement',
+    miniPreviewLines: ['"1·3문단은 유지하고 2문단만', '시민이 이해하기 쉽게 풀어서 써줘"'],
+  },
+  {
+    step: 9,
+    phase: '종합 평가',
+    title: '9단계 · 실전 종합 퀴즈로 실력 확인',
+    mood: 'quiz',
+    dialogue:
+      '지금까지 배운 7가지 원칙을 총동원해 볼 시간이에요! 잘못된 프롬프트에서 위험 요소를 찾아내는 실전 4문항에 도전해 보세요.',
+    highlightText: '현업에서 흔히 하는 실수를 진단하며 실전 감각을 최종 점검합니다.',
+    miniPreviewLabel: '종합 평가 · 4문항',
+    miniPreviewLines: ['결함 프롬프트 진단 · 거절 응대', '최종 검수 1순위 · 후속 수정'],
+  },
+  {
+    step: 10,
+    phase: '요약 & 실전 예제',
+    title: '10단계 · 핵심 요약 & 과제 제출 키트 복사',
+    mood: 'celebrate',
+    dialogue:
+      '마지막 10단계에선 전체 요약표와 사례별 완성 예제, 맞춤 프롬프트 생성기를 드려요! 복사 버튼 하나로 과제 1을 멋지게 끝내보세요!',
+    highlightText: '맞춤형 프롬프트를 직접 조립·복사하고 제출 전 체크리스트로 마무리합니다.',
+    miniPreviewLabel: '과제 1 완성 키트',
+    miniPreviewLines: ['7원칙 요약표 · 3대 완성 예제', '맞춤 프롬프트 생성기 · 점검표'],
+  },
+];
+
